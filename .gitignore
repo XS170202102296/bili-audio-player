@@ -1,0 +1,15 @@
+# deps / build output
+node_modules/
+dist/
+src-tauri/gen/
+src-tauri/target/
+*.log
+
+# build artifacts (发布的 exe 通过 GitHub Releases 分发，不入库)
+*.exe
+*.msi
+*.zip
+
+# local env
+.DS_Store
+Thumbs.db
